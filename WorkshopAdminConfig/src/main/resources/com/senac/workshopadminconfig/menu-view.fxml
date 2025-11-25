@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="200.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.senac.workshopadminconfig.controller.MenuController">
+   <children>
+      <Button layoutX="172.0" layoutY="121.0" mnemonicParsing="false" onAction="#sair" prefHeight="65.0" prefWidth="117.0" text="Sair" />
+      <Button layoutX="51.0" layoutY="61.0" mnemonicParsing="false" text="Teste de API e Banco" onAction="#abrirTeladoBanco"/>
+      <Button layoutX="51.0" layoutY="14.0" mnemonicParsing="false" text="Configuração Adm" onAction="#abrirConfigurarAdm" />
+   </children>
+</AnchorPane>

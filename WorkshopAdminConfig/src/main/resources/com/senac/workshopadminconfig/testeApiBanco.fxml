@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="200.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.senac.workshopadminconfig.controller.TesteApiBancoController">
+   <children>
+      <Button layoutX="14.0" layoutY="161.0" mnemonicParsing="false" onAction="#voltar" text="Voltar" />
+      <Button layoutX="219.0" layoutY="161.0" mnemonicParsing="false" onAction="#consultaCep" text="Consultar" />
+      <Label layoutX="14.0" layoutY="14.0" text="CEP" />
+      <TextField fx:id="txtCep" layoutX="73.0" layoutY="10.0" prefHeight="25.0" prefWidth="203.0" />
+      <TextArea fx:id="txtEndereco" layoutX="73.0" layoutY="45.0" prefHeight="88.0" prefWidth="203.0" />
+      <Label layoutX="14.0" layoutY="53.0" text="Endereco" />
+   </children>
+</AnchorPane>

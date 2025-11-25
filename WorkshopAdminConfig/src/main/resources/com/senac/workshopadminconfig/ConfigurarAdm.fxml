@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="350.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.senac.workshopadminconfig.controller.ConfigurarAdmController">
+    <children>
+        <Label layoutX="87.0" layoutY="14.0" text="Criar Super Administrador">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="35.0" layoutY="60.0" text="Nome" />
+        <TextField fx:id="txtNome" layoutX="130.0" layoutY="56.0" prefHeight="25.0" prefWidth="220.0" />
+
+        <Label layoutX="35.0" layoutY="100.0" text="Email" />
+        <TextField fx:id="txtEmail" layoutX="130.0" layoutY="96.0" prefHeight="25.0" prefWidth="220.0" />
+
+        <Label layoutX="35.0" layoutY="140.0" text="CPF" />
+        <TextField fx:id="txtCpf" layoutX="130.0" layoutY="136.0" prefHeight="25.0" prefWidth="220.0" />
+
+        <Label layoutX="35.0" layoutY="180.0" text="Senha" />
+        <PasswordField fx:id="txtSenha" layoutX="130.0" layoutY="176.0" prefHeight="25.0" prefWidth="220.0" />
+
+        <Label layoutX="35.0" layoutY="220.0" text="Confirmar" />
+        <PasswordField fx:id="txtConfirmarSenha" layoutX="130.0" layoutY="216.0" prefHeight="25.0" prefWidth="220.0" />
+
+        <Button layoutX="165.0" layoutY="280.0" mnemonicParsing="false" text="Salvar Admin" onAction="#salvarAdmin" />
+        <Button layoutX="35.0" layoutY="280.0" mnemonicParsing="false" text="Voltar" onAction="#voltar"/>
+        <Button layoutX="315.0" layoutY="280.0" mnemonicParsing="false" text="Sair" onAction="#sair"/>
+    </children>
+</AnchorPane>
